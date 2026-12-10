@@ -20,7 +20,7 @@
 | :---- | :---- |
 | 프로젝트 목표 | 강의·시험·수료 시스템을 하나의 LMS로 통합하고, SSO 1회 로그인으로 수강·수료·진도·성취도를 일관되게 관리한다. |
 | 핵심 기능 | SSO 로그인, 강의 관리, 수강 신청, 시험 관리, 진도·성취도 집계, 수료 관리, 실시간 대시보드 |
-| 기술 스택 | Java 17+, Spring Boot 3.3, React 18, MySQL 8.0, AWS EC2/RDS/S3, Docker, GitHub Actions |
+| 기술 스택 | Java 17+, Spring Boot 3.3, React 18, PostgreSQL, AWS EC2/RDS/S3, Docker, GitHub Actions |
 | 팀 운영 키워드 | 명확한 담당 · 빠른 공유 · 근거 있는 결정 · 리뷰 후 반영 · 재현 가능한 결과 |
 
 **크림치즈 SI 팀의 작업 원칙**
