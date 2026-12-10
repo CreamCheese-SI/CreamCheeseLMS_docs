@@ -1,3 +1,24 @@
+# ── 개인 AI 도구 지침/상태 ──
 CLAUDE.md
 AGENTS.md
 GEMINI.md
+.omc/
+.claude/settings.local.json
+
+# ── macOS ──
+.DS_Store
+._*
+
+# ── Windows ──
+Thumbs.db
+desktop.ini
+
+# ── Office 임시/잠금 파일 ──
+~$*
+*.tmp
+.~lock.*#
+
+# ── 에디터 ──
+.vscode/
+.idea/
+*.swp
