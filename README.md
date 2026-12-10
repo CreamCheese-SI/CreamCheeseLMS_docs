@@ -9,7 +9,7 @@
 CreamCheeseLMS_docs/
 ├── README.md
 ├── .gitignore
-├── 크림치즈_SI_통합LMS_그라운드룰_컨벤션.pdf    # 팀 그라운드룰·컨벤션
+├── 크림치즈_SI_통합LMS_그라운드룰_컨벤션.md    # 팀 그라운드룰·컨벤션
 │
 ├── reference/                                   # 부트캠프 제공 참고 자료
 │   ├── 02_교보DTS_실전SI프로젝트_산출물작성가이드_훈련생용.pdf
