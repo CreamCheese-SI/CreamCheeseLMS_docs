@@ -5,6 +5,12 @@ GEMINI.md
 .omc/
 .claude/settings.local.json
 
+# ── 민감정보 안전망 (그라운드룰 6·7.3: 배포 설계서 작업 중 키·환경변수 파일이 섞이지 않게) ──
+.env
+.env.*
+!.env.example
+*.pem
+
 # ── macOS ──
 .DS_Store
 ._*
