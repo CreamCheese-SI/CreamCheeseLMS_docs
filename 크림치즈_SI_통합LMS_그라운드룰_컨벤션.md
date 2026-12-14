@@ -44,7 +44,7 @@
 
 **회의·업무 보드 운영**
 
-* 칸반 상태: Backlog → Ready → In Progress → Review → Done  
+* 칸반 상태: Todo → In progress → Done  
 * 리뷰 대기 작업을 장기간 방치하지 않는다.  
 * 하루 이상 막힌 작업은 “블로커”로 표시하고 도움을 요청한다.
 
