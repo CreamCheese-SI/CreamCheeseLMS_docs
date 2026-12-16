@@ -1,0 +1,287 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="페이지-1" id="-6prLV4Plrj2fw5y8zcG">
+    <mxGraphModel grid="0" page="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" background="light-dark(#FFFFFF,#FBFBFB)" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-528" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#5A626E;strokeWidth=1.5;verticalAlign=top;align=center;fontStyle=1;fontSize=15;fontColor=light-dark(#1B1F24,#000000);spacingTop=6;connectable=0;" value="크림치즈LMS" vertex="1">
+          <mxGeometry height="1740" width="560" x="288" y="219" as="geometry" />
+        </mxCell>
+        <mxCell id="4h3Pif7wcfA_fzqV5KMH-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24,#000000);fillColor=#EEF4FF;" value="임직원" vertex="1">
+          <mxGeometry height="60" width="30" x="86" y="509" as="geometry" />
+        </mxCell>
+        <mxCell id="IOYHA_fqvHkgGRm-g0pO-2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24,#000000);fillColor=#EEF4FF;" value="강사" vertex="1">
+          <mxGeometry height="60" width="30" x="86" y="1028" as="geometry" />
+        </mxCell>
+        <mxCell id="fYdgUkkMvuOqVmS-WINL-3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24,#000000);fillColor=#EEF4FF;" value="관리자" vertex="1">
+          <mxGeometry height="60" width="30" x="86" y="1555" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-441" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="UC-02 수강 신청&lt;br&gt;&lt;span style=&quot;font-size: 10px; color: rgb(90, 98, 110);&quot;&gt;FR-04&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="160" x="340" y="264" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-442" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=11;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="정원·중복 신청 확인" vertex="1">
+          <mxGeometry height="36" width="170" x="640" y="248" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-443" edge="1" parent="1" source="Yncrj-LVlTu6f31VDBwe-441" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);dashed=1;endArrow=open;endSize=8;" target="Yncrj-LVlTu6f31VDBwe-442" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-444" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=11;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="수강 취소" vertex="1">
+          <mxGeometry height="36" width="170" x="640" y="294" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-445" edge="1" parent="1" source="Yncrj-LVlTu6f31VDBwe-444" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);dashed=1;endArrow=open;endSize=8;" target="Yncrj-LVlTu6f31VDBwe-441" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-446" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="UC-03 강의 수강&lt;br&gt;&lt;span style=&quot;font-size: 10px; color: rgb(90, 98, 110);&quot;&gt;FR-05&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="160" x="340" y="397" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-447" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=11;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="학습 이력 저장" vertex="1">
+          <mxGeometry height="36" width="170" x="640" y="358" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-448" edge="1" parent="1" source="Yncrj-LVlTu6f31VDBwe-446" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);dashed=1;endArrow=open;endSize=8;" target="Yncrj-LVlTu6f31VDBwe-447" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-449" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=11;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="진도율 자동 계산" vertex="1">
+          <mxGeometry height="36" width="170" x="640" y="404" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-450" edge="1" parent="1" source="Yncrj-LVlTu6f31VDBwe-446" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);dashed=1;endArrow=open;endSize=8;" target="Yncrj-LVlTu6f31VDBwe-449" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-451" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=11;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="이어보기" vertex="1">
+          <mxGeometry height="36" width="170" x="640" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-452" edge="1" parent="1" source="Yncrj-LVlTu6f31VDBwe-451" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);dashed=1;endArrow=open;endSize=8;" target="Yncrj-LVlTu6f31VDBwe-446" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-453" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="UC-04 시험 응시&lt;br&gt;&lt;span style=&quot;font-size: 10px; color: rgb(90, 98, 110);&quot;&gt;FR-06 · FR-07&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="160" x="340" y="553" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-454" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=11;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="객관식 자동 채점" vertex="1">
+          <mxGeometry height="36" width="170" x="640" y="514" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-455" edge="1" parent="1" source="Yncrj-LVlTu6f31VDBwe-453" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);dashed=1;endArrow=open;endSize=8;" target="Yncrj-LVlTu6f31VDBwe-454" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-456" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=11;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="답안 임시 저장" vertex="1">
+          <mxGeometry height="36" width="170" x="640" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-457" edge="1" parent="1" source="Yncrj-LVlTu6f31VDBwe-456" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);dashed=1;endArrow=open;endSize=8;" target="Yncrj-LVlTu6f31VDBwe-453" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-458" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=11;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="재응시" vertex="1">
+          <mxGeometry height="36" width="170" x="640" y="606" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-459" edge="1" parent="1" source="Yncrj-LVlTu6f31VDBwe-458" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);dashed=1;endArrow=open;endSize=8;" target="Yncrj-LVlTu6f31VDBwe-453" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-460" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="UC-05 과제 제출&lt;br&gt;&lt;span style=&quot;font-size: 10px; color: rgb(90, 98, 110);&quot;&gt;FR-06&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="160" x="340" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-461" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=11;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="과제 파일 업로드" vertex="1">
+          <mxGeometry height="36" width="170" x="640" y="677" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-462" edge="1" parent="1" source="Yncrj-LVlTu6f31VDBwe-460" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);dashed=1;endArrow=open;endSize=8;" target="Yncrj-LVlTu6f31VDBwe-461" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-463" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="UC-06 수료증 발급&lt;br&gt;&lt;span style=&quot;font-size: 10px; color: rgb(90, 98, 110);&quot;&gt;FR-08&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="160" x="340" y="764" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-464" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=11;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="수료 자동 판정" vertex="1">
+          <mxGeometry height="36" width="170" x="640" y="748" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-465" edge="1" parent="1" source="Yncrj-LVlTu6f31VDBwe-463" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);dashed=1;endArrow=open;endSize=8;" target="Yncrj-LVlTu6f31VDBwe-464" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-466" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=11;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="수료증 PDF 생성" vertex="1">
+          <mxGeometry height="36" width="170" x="640" y="794" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-467" edge="1" parent="1" source="Yncrj-LVlTu6f31VDBwe-463" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);dashed=1;endArrow=open;endSize=8;" target="Yncrj-LVlTu6f31VDBwe-466" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-469" edge="1" parent="1" source="4h3Pif7wcfA_fzqV5KMH-1" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);endArrow=none;startArrow=none;" target="Yncrj-LVlTu6f31VDBwe-441" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-470" edge="1" parent="1" source="4h3Pif7wcfA_fzqV5KMH-1" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);endArrow=none;startArrow=none;" target="Yncrj-LVlTu6f31VDBwe-446" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-471" edge="1" parent="1" source="4h3Pif7wcfA_fzqV5KMH-1" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);endArrow=none;startArrow=none;" target="Yncrj-LVlTu6f31VDBwe-453" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-472" edge="1" parent="1" source="4h3Pif7wcfA_fzqV5KMH-1" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);endArrow=none;startArrow=none;" target="Yncrj-LVlTu6f31VDBwe-460" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-473" edge="1" parent="1" source="4h3Pif7wcfA_fzqV5KMH-1" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);endArrow=none;startArrow=none;" target="Yncrj-LVlTu6f31VDBwe-463" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-474" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="UC-07 강의 관리&lt;br&gt;&lt;span style=&quot;font-size: 10px; color: rgb(90, 98, 110);&quot;&gt;FR-03&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="160" x="340" y="939" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-475" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=11;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="강의 등록" vertex="1">
+          <mxGeometry height="36" width="170" x="640" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-476" edge="1" parent="1" source="Yncrj-LVlTu6f31VDBwe-475" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);dashed=1;endArrow=open;endSize=8;" target="Yncrj-LVlTu6f31VDBwe-474" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-477" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=11;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="강의 수정·삭제" vertex="1">
+          <mxGeometry height="36" width="170" x="640" y="946" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-478" edge="1" parent="1" source="Yncrj-LVlTu6f31VDBwe-477" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);dashed=1;endArrow=open;endSize=8;" target="Yncrj-LVlTu6f31VDBwe-474" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-479" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=11;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="차시별 자료 업로드" vertex="1">
+          <mxGeometry height="36" width="170" x="640" y="992" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-480" edge="1" parent="1" source="Yncrj-LVlTu6f31VDBwe-479" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);dashed=1;endArrow=open;endSize=8;" target="Yncrj-LVlTu6f31VDBwe-474" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-481" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="UC-08 시험·과제 출제&lt;br&gt;&lt;span style=&quot;font-size: 10px; color: rgb(90, 98, 110);&quot;&gt;FR-03&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="160" x="340" y="1072" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-482" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=11;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="시험 출제" vertex="1">
+          <mxGeometry height="36" width="170" x="640" y="1056" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-483" edge="1" parent="1" source="Yncrj-LVlTu6f31VDBwe-482" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);dashed=1;endArrow=open;endSize=8;" target="Yncrj-LVlTu6f31VDBwe-481" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-484" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=11;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="과제 등록" vertex="1">
+          <mxGeometry height="36" width="170" x="640" y="1102" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-485" edge="1" parent="1" source="Yncrj-LVlTu6f31VDBwe-484" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);dashed=1;endArrow=open;endSize=8;" target="Yncrj-LVlTu6f31VDBwe-481" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-486" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="UC-09 주관식·과제 채점&lt;br&gt;&lt;span style=&quot;font-size: 10px; color: rgb(90, 98, 110);&quot;&gt;FR-07&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="160" x="340" y="1166" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-487" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=11;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="채점 결과 반영(합격·재응시)" vertex="1">
+          <mxGeometry height="36" width="170" x="640" y="1173" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-488" edge="1" parent="1" source="Yncrj-LVlTu6f31VDBwe-486" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);dashed=1;endArrow=open;endSize=8;" target="Yncrj-LVlTu6f31VDBwe-487" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-490" edge="1" parent="1" source="IOYHA_fqvHkgGRm-g0pO-2" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);endArrow=none;startArrow=none;" target="Yncrj-LVlTu6f31VDBwe-474" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-491" edge="1" parent="1" source="IOYHA_fqvHkgGRm-g0pO-2" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);endArrow=none;startArrow=none;" target="Yncrj-LVlTu6f31VDBwe-481" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-492" edge="1" parent="1" source="IOYHA_fqvHkgGRm-g0pO-2" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);endArrow=none;startArrow=none;" target="Yncrj-LVlTu6f31VDBwe-486" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-493" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="UC-10 권한 관리&lt;br&gt;&lt;span style=&quot;font-size: 10px; color: rgb(90, 98, 110);&quot;&gt;FR-02&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="160" x="340" y="1302" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-494" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=11;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="역할 부여" vertex="1">
+          <mxGeometry height="36" width="170" x="640" y="1286" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-495" edge="1" parent="1" source="Yncrj-LVlTu6f31VDBwe-493" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);dashed=1;endArrow=open;endSize=8;" target="Yncrj-LVlTu6f31VDBwe-494" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-496" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=11;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="메뉴·API 권한 설정" vertex="1">
+          <mxGeometry height="36" width="170" x="640" y="1332" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-497" edge="1" parent="1" source="Yncrj-LVlTu6f31VDBwe-496" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);dashed=1;endArrow=open;endSize=8;" target="Yncrj-LVlTu6f31VDBwe-493" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-498" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="UC-11 수강 관리&lt;br&gt;&lt;span style=&quot;font-size: 10px; color: rgb(90, 98, 110);&quot;&gt;FR-04&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="160" x="340" y="1412" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-499" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=11;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="수강 현황 조회" vertex="1">
+          <mxGeometry height="36" width="170" x="640" y="1396" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-500" edge="1" parent="1" source="Yncrj-LVlTu6f31VDBwe-498" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);dashed=1;endArrow=open;endSize=8;" target="Yncrj-LVlTu6f31VDBwe-499" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-501" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=11;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="필수 교육 자동 배정" vertex="1">
+          <mxGeometry height="36" width="170" x="640" y="1442" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-502" edge="1" parent="1" source="Yncrj-LVlTu6f31VDBwe-501" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);dashed=1;endArrow=open;endSize=8;" target="Yncrj-LVlTu6f31VDBwe-498" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-503" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="UC-12 대시보드 조회&lt;br&gt;&lt;span style=&quot;font-size: 10px; color: rgb(90, 98, 110);&quot;&gt;FR-09&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="160" x="340" y="1545" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-504" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=11;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="부서별 이수율 조회" vertex="1">
+          <mxGeometry height="36" width="170" x="640" y="1506" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-505" edge="1" parent="1" source="Yncrj-LVlTu6f31VDBwe-503" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);dashed=1;endArrow=open;endSize=8;" target="Yncrj-LVlTu6f31VDBwe-504" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-506" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=11;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="미이수자 조회" vertex="1">
+          <mxGeometry height="36" width="170" x="640" y="1552" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-507" edge="1" parent="1" source="Yncrj-LVlTu6f31VDBwe-503" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);dashed=1;endArrow=open;endSize=8;" target="Yncrj-LVlTu6f31VDBwe-506" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-508" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=11;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="학습 통계 조회" vertex="1">
+          <mxGeometry height="36" width="170" x="640" y="1598" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-509" edge="1" parent="1" source="Yncrj-LVlTu6f31VDBwe-503" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);dashed=1;endArrow=open;endSize=8;" target="Yncrj-LVlTu6f31VDBwe-508" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-510" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="UC-13 인사 정보 동기화&lt;br&gt;&lt;span style=&quot;font-size: 10px; color: rgb(90, 98, 110);&quot;&gt;FR-10&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="160" x="338" y="1738" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-511" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=11;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="계정 생성·비활성화" vertex="1">
+          <mxGeometry height="36" width="170" x="638" y="1707" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-512" edge="1" parent="1" source="Yncrj-LVlTu6f31VDBwe-510" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);dashed=1;endArrow=open;endSize=8;" target="Yncrj-LVlTu6f31VDBwe-511" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-513" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=11;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="부서 이동 반영" vertex="1">
+          <mxGeometry height="36" width="170" x="638" y="1783" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-514" edge="1" parent="1" source="Yncrj-LVlTu6f31VDBwe-510" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);dashed=1;endArrow=open;endSize=8;" target="Yncrj-LVlTu6f31VDBwe-513" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-515" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="UC-14 데이터 마이그레이션&lt;br&gt;&lt;span style=&quot;font-size: 10px; color: rgb(90, 98, 110);&quot;&gt;FR-11&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="160" x="338" y="1863" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-516" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=11;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="사용자·수강 데이터 이관" vertex="1">
+          <mxGeometry height="36" width="170" x="638" y="1847" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-517" edge="1" parent="1" source="Yncrj-LVlTu6f31VDBwe-515" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);dashed=1;endArrow=open;endSize=8;" target="Yncrj-LVlTu6f31VDBwe-516" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-518" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=11;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="정합성 검증" vertex="1">
+          <mxGeometry height="36" width="170" x="638" y="1893" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-519" edge="1" parent="1" source="Yncrj-LVlTu6f31VDBwe-515" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);dashed=1;endArrow=open;endSize=8;" target="Yncrj-LVlTu6f31VDBwe-518" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-521" edge="1" parent="1" source="fYdgUkkMvuOqVmS-WINL-3" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);endArrow=none;startArrow=none;" target="Yncrj-LVlTu6f31VDBwe-493" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-522" edge="1" parent="1" source="fYdgUkkMvuOqVmS-WINL-3" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);endArrow=none;startArrow=none;" target="Yncrj-LVlTu6f31VDBwe-498" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-523" edge="1" parent="1" source="fYdgUkkMvuOqVmS-WINL-3" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);endArrow=none;startArrow=none;" target="Yncrj-LVlTu6f31VDBwe-503" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-524" edge="1" parent="1" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);endArrow=none;startArrow=none;" target="Yncrj-LVlTu6f31VDBwe-510" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="114" y="1636.253918495298" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-525" edge="1" parent="1" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);endArrow=none;startArrow=none;" target="Yncrj-LVlTu6f31VDBwe-515" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="114" y="1642.1316614420061" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-526" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24,#000000);fillColor=#EEF4FF;" value="HR 시스템&lt;br&gt;(Mock API)" vertex="1">
+          <mxGeometry height="60" width="30" x="898" y="1733" as="geometry" />
+        </mxCell>
+        <mxCell id="Yncrj-LVlTu6f31VDBwe-527" edge="1" parent="1" source="Yncrj-LVlTu6f31VDBwe-526" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);endArrow=none;startArrow=none;" target="Yncrj-LVlTu6f31VDBwe-510" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jr9aT9oCA1in0T2FREC0-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=11;fontColor=light-dark(#1B1F24,#000000);fillColor=light-dark(#EEF4FF,#D5E8D4);gradientColor=light-dark(transparent,#FFFFFF);" value="사용자 활동 분석" vertex="1">
+          <mxGeometry height="36" width="170" x="640" y="1644" as="geometry" />
+        </mxCell>
+        <mxCell id="jr9aT9oCA1in0T2FREC0-2" edge="1" parent="1" style="html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=10;fontColor=light-dark(#3D4451,#3D4451);labelBackgroundColor=light-dark(#FFFFFF,#FBFBFB);dashed=1;endArrow=open;endSize=8;entryX=0.02;entryY=0.29;entryDx=0;entryDy=0;entryPerimeter=0;" target="jr9aT9oCA1in0T2FREC0-1" value="«include»">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="489.33" y="1588.33" as="sourcePoint" />
+            <mxPoint x="634.56" y="1661.78" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
