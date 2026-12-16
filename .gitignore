@@ -5,6 +5,17 @@ GEMINI.md
 .omc/
 .claude/settings.local.json
 
+# ── 민감정보 (당부사항: .env는 첫 커밋 전에 .gitignore에 넣는다) ──
+.env
+.env.*
+!.env.example
+
+# ── Python (D-14 시드 데이터 스크립트 등) ──
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
 # ── macOS ──
 .DS_Store
 ._*
